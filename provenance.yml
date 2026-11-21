@@ -125,6 +125,9 @@ artifacts:
   heartbeat/2026-11-13.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-20.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -134,7 +137,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-06T143934.yml:
+  kin/checks-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -203,6 +206,9 @@ artifacts:
   kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-13T214628.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/plausible-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -254,27 +260,51 @@ artifacts:
   overlays/plausible-customprops-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/plausible-customprops-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/plausible-events-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/plausible-events-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/plausible-goals-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/plausible-goals-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/plausible-guests-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/plausible-guests-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/plausible-query-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/plausible-query-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/plausible-shared-links-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/plausible-sharedlinks-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
   overlays/plausible-sites-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/plausible-sites-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/plausible-teams-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/plausible-teams-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   packages/plausible-packages.yml:
     method: searched
     evidence: declared in the artifact
@@ -315,9 +345,6 @@ artifacts:
     method: generated
     evidence: declared in the artifact
   skills/plausible-share-and-embed-dashboard.md:
-    method: generated
-    evidence: declared in the artifact
-  sla/plausible-sla.yml:
     method: generated
     evidence: declared in the artifact
   terms/plausible-terms-of-service.yml:
